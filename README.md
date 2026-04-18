@@ -23,7 +23,3 @@ This project showcases a clean layout with a sidebar, carousel, and food cards.
 
 * HTML5
 * CSS3
-
-**Sushmitha**
-GitHub: https://github.com/sushmitha-6168
-
